@@ -2,13 +2,6 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-07",
   "minSupportedVersion": "2.0.0",
-  "radioStreamOverrides": {
-    "light-fm-kasese": [
-      "https://cast.julyhost.net/listen/lightfm/radio.mp3"
-    ],
-    "ubc-ngeya-fm": [
-      "https://cast.julyhost.net/listen/ubc_ngeya_fm/radio.mp3"
-    ]
-  },
+  "radioStreamOverrides": {},
   "extraRadioStations": []
 }
