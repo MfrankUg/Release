@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-07",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-18",
   "minSupportedVersion": "2.0.0",
   "radioStreamOverrides": {},
   "extraRadioStations": []
