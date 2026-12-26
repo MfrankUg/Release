@@ -1,7 +1,20 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-26",
   "minSupportedVersion": "2.0.0",
   "radioStreamOverrides": {},
-  "extraRadioStations": []
+  "extraRadioStations": [
+    {
+      "id": "radiocity",
+      "name": "Radiocity",
+      "genre": "Hits & Urban",
+      "city": "Kampala",
+      "frequency": "97.0 FM",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/30915.v9.png",
+      "tags": ["Music", "Afrobeats", "Hip Hop", "Local", "Talk Shows"],
+      "streamUrls": [
+        "https://cast1.my-control-panel.com/proxy/richar16/stream"
+      ]
+    }
+  ]
 }
